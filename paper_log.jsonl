@@ -8,3 +8,4 @@
 {"m": "$WIF", "ts": 1796537100, "tipo": "saida", "px": 0.12105345810301864, "motivo": "tempo", "fracao": 1.0, "valor_liquido": 9.940881999300549}
 {"m": "MEW", "ts": 1796549400, "tipo": "saida", "px": 0.00024864714428415847, "motivo": "tempo", "fracao": 1.0, "valor_liquido": 9.702876833685563}
 {"m": "Pnut", "ts": 1796554500, "tipo": "compra", "px": 0.022228621800261826, "custo": 9.98529463202641}
+{"m": "POPCAT", "ts": 1796601900, "tipo": "saida", "px": 0.024055246781676618, "motivo": "tempo", "fracao": 1.0, "valor_liquido": 10.529777096185844}
