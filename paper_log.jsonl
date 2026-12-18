@@ -20,3 +20,4 @@
 {"m": "$WIF", "ts": 1797487800, "tipo": "compra", "px": 0.10687134879827571, "custo": 10.19463348264017}
 {"m": "Pnut", "ts": 1797515700, "tipo": "stop", "px": 0.00633614773958549, "motivo": "stop (empate)", "fracao": 0.5, "valor_liquido": 4.738239510343501}
 {"m": "Pnut", "ts": 1797531600, "tipo": "compra", "px": 0.007007013306644267, "custo": 10.201853943599662}
+{"m": "$WIF", "ts": 1797599700, "tipo": "saida", "px": 0.11085678563696523, "motivo": "tempo", "fracao": 1.0, "valor_liquido": 10.211071546504511}
