@@ -25,3 +25,5 @@
 {"m": "MEW", "ts": 1797629700, "tipo": "saida", "px": 0.0002603365624028378, "motivo": "tempo", "fracao": 1.0, "valor_liquido": 10.179565572337049}
 {"m": "Pnut", "ts": 1797633900, "tipo": "saida", "px": 0.006621452195289776, "motivo": "tempo", "fracao": 1.0, "valor_liquido": 9.308894719512635}
 {"m": "$WIF", "ts": 1797723300, "tipo": "saida", "px": 0.11862989008389871, "motivo": "tempo", "fracao": 1.0, "valor_liquido": 10.011521273200845}
+{"m": "MEW", "ts": 1797774600, "tipo": "compra", "px": 0.00027107609917693053, "custo": 9.898787059161172}
+{"m": "$WIF", "ts": 1797789600, "tipo": "compra", "px": 0.11736577960486233, "custo": 9.844117158693818}
